@@ -1,0 +1,8 @@
+{
+  "name": "responsive-control-contract",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "playwright": "1.65.1" }
+}
